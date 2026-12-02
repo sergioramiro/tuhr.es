@@ -386,7 +386,7 @@ El trabajo por cuenta ajena es preferible si:
 
 3. **No crear un fondo de emergencia.** Antes de darte de alta, ten al menos 6 meses de gastos fijos cubiertos. Los primeros meses suelen ser irregulares.
 
-4. **Contratar un gestor barato o hacerlo todo uno mismo.** Un error fiscal puede costarte más que los ahorros de la gestoría. Invierte en un buen asesor fiscal desde el principio.
+4. **Contratar un gestor barato o hacerlo todo uno mismo.** Un error fiscal puede costarte más que los ahorros de la gestoría. Invierte en un buen asesor fiscal desde el principio. Si estás en Sevilla o su provincia, en elegirgestoria.es puedes [comparar gestorías](https://elegirgestoria.es/sevilla/) y pedir hasta tres propuestas, gratis y sin compromiso.
 
 5. **No diversificar clientes.** Depender de un solo cliente es casi tan inseguro como tener un jefe, pero sin las protecciones laborales.
 
