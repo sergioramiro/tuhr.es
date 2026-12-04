@@ -238,7 +238,7 @@ Aunque la ley no exige una forma específica para solicitar vacaciones, es recom
 
 ### 4. No acumules vacaciones al final del año
 
-El Estatuto no tiene un artículo 38.5 ni dice, como regla general, que las vacaciones deban disfrutarse dentro del año natural y puedan acumularse hasta 18 meses desde el 1 de enero siguiente. El plazo de dieciocho meses del artículo 38.3 se aplica cuando una incapacidad temporal por contingencias distintas del embarazo, el parto o la lactancia te impide disfrutarlas, total o parcialmente, en el año natural: entonces puedes tomarlas al terminar la baja, si no han pasado más de dieciocho meses desde el final del año en que se originaron. En el resto de casos, mira tu convenio y no dejes el disfrute para el último momento si puedes evitarlo.
+El Estatuto no dice, como regla general, que las vacaciones deban disfrutarse dentro del año natural y puedan acumularse hasta 18 meses desde el 1 de enero siguiente. El plazo de dieciocho meses del artículo 38.3 se aplica cuando una incapacidad temporal por contingencias distintas del embarazo, el parto o la lactancia te impide disfrutarlas, total o parcialmente, en el año natural: entonces puedes tomarlas al terminar la baja, si no han pasado más de dieciocho meses desde el final del año en que se originaron. En el resto de casos, mira tu convenio y no dejes el disfrute para el último momento si puedes evitarlo.
 
 Acumular vacaciones genera una carga mental innecesaria y puede generar conflictos con la empresa si intentas disfrutarlas todas juntas. Lo ideal es planificar al menos una semana de descanso por trimestre.
 
@@ -254,7 +254,7 @@ Consulta tu convenio colectivo en el BOE o en la web de tu sindicato.
 
 ### 6. Si estás de baja médica durante vacaciones
 
-La regla está en el artículo **38.3** del Estatuto (no en un 38.4). Si el periodo de vacaciones fijado en el calendario coincide con una incapacidad temporal por embarazo, parto o lactancia natural, o con una suspensión del contrato de los apartados 4, 5 y 7 del artículo 48, tienes derecho a disfrutar las vacaciones en otra fecha al terminar esa situación, aunque haya acabado el año natural.
+La regla está en el artículo **38.3** del Estatuto. Si el periodo de vacaciones fijado en el calendario coincide con una incapacidad temporal por embarazo, parto o lactancia natural, o con una suspensión del contrato de los apartados 4, 5 y 7 del artículo 48, tienes derecho a disfrutar las vacaciones en otra fecha al terminar esa situación, aunque haya acabado el año natural.
 
 Si coincide con una incapacidad temporal por **otras contingencias** que te impida disfrutarlas, total o parcialmente, durante el año natural, podrás tomarlas cuando termine la baja, **siempre que no hayan transcurrido más de dieciocho meses** desde el final del año en que se originaron.
 
@@ -337,7 +337,7 @@ Si te ausentas sin la autorización de la empresa, puede ser considerado **aband
 
 ### ¿Se pueden acumular vacaciones de dos años?
 
-No como regla general del Estatuto. El artículo 38.3 permite disfrutarlas fuera del año natural cuando coinciden con una incapacidad temporal o con una suspensión por nacimiento o cuidado, en los términos de ese precepto (con el límite de dieciocho meses en las IT distintas del embarazo, el parto o la lactancia). Fuera de esos casos, mira tu convenio. No hay un artículo 38.5 que autorice a acumular dos años hasta el 1 de enero más dieciocho meses.
+No como regla general del Estatuto. El artículo 38.3 permite disfrutarlas fuera del año natural cuando coinciden con una incapacidad temporal o con una suspensión por nacimiento o cuidado, en los términos de ese precepto (con el límite de dieciocho meses en las IT distintas del embarazo, el parto o la lactancia). Fuera de esos casos, mira tu convenio.
 
 ---
 
