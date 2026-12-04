@@ -10,7 +10,7 @@ readTime: 10 min
 
 # Vacaciones laborales en España: tus derechos reales en 2026
 
-**Última actualización:** Septiembre 2026 | **Lectura:** 10 min
+**Última actualización:** Diciembre 2026 | **Lectura:** 10 min
 
 ---
 
@@ -92,27 +92,15 @@ Para el cálculo proporcional, se entiende por mes completo aquel en el que el t
 
 ## ¿Qué pasa con los días festivos? ¿Se descuentan?
 
-Esta es una de las dudas más habituales y la respuesta es inequívoca: **los días festivos no se descuentan de tus vacaciones.**
+Esta es una de las dudas más habituales. El artículo 38 del Estatuto de los Trabajadores no regula qué ocurre cuando un festivo cae dentro de las vacaciones. Sí fija un mínimo de **30 días naturales** al año —y los días naturales son días de calendario: incluyen sábados, domingos y festivos—, que no se pueden sustituir por dinero mientras dura el contrato. Las fechas se acuerdan entre la empresa y tú, de conformidad con el convenio, y debes conocerlas con al menos dos meses de antelación. Si el periodo coincide con una incapacidad temporal o con una suspensión por nacimiento o cuidado prevista en el artículo 48, el propio artículo 38 permite disfrutarlas en otra fecha, en los términos de ese precepto.
 
-Si tus vacaciones coinciden con un puente o un festivo nacional o autonómico, ese día festivo sigue siendo festivo y no "consume" tu derecho a vacaciones. Es decir, si te vas de vacaciones del 6 al 10 de enero (del lunes 5 al viernes 9), el martes 6 de enero (Epifanía del Señor) es festivo y no se te descuenta de tus 30 días naturales. Sin embargo, los días de fin de semana entre medias (sábado y domingo) sí cuentan como parte del periodo vacacional, aunque no trabajes esos días.
+Por eso, si tus vacaciones se computan en **días naturales**, un festivo que cae dentro del periodo forma parte de esos días de calendario. No esperes, como regla del Estatuto, que ese festivo se sume o se «descuente» a mayores. **Ejemplo:** si disfrutas del 1 al 30 de julio (30 días naturales) y en ese tramo hay un festivo, ese festivo ya cuenta como uno de los 30 días.
 
-### Ejemplo práctico del efecto festivos
-
-Imagina que te vas de vacaciones del 29 de diciembre de 2025 al 1 de enero de 2026:
-
-- **29 diciembre (lunes):** vacaciones
-- **30 diciembre (martes):** vacaciones
-- **31 diciembre (miércoles):** vacaciones
-- **1 enero (jueves):** festivo (Año Nuevo) — **NO** consume vacaciones
-- **2 enero (viernes):** vacaciones
-- **3 enero (sábado):** fin de semana — consume vacaciones
-- **4 enero (domingo):** fin de semana — consume vacaciones
-
-En este caso, de los 7 días de ausencia, solo 5 se descuentan de tus vacaciones (30 diciembre, 31 diciembre, 2 enero, 3 enero y 4 enero). El 1 de enero es festivo y el fin de semana 3-4 sí cuenta. Tu.balance real: **5 días de vacaciones consumidos**.
+Si tu convenio computa las vacaciones en **días laborables**, el trato del festivo puede ser otro: en muchos casos el festivo no se cuenta como día de vacaciones, porque no era laborable. Eso no lo dice el Estatuto; depende de cómo esté redactado tu convenio. Compruébalo ahí antes de dar por sentado un recuento u otro.
 
 ### Los puentes no están regulados estatalmente
 
-El gobierno puede declarar un día como festivo nacional (como el puente del 6 de diciembre cuando cae entre semana), pero la decisión de crear puentes recae en las Comunidades Autónomas. Si tu comunidad no declara el puente, ese día es laborable y, si coinciden con tus vacaciones, no se te descuenta como festivo. Consulta siempre el calendario de tu comunidad.
+El Gobierno puede declarar un día como festivo nacional, pero la decisión de crear puentes recae en las Comunidades Autónomas. Si tu comunidad no declara el puente, ese día es laborable. Cómo se cuente si cae junto a tus vacaciones depende de si tu convenio computa en días naturales o laborables. Consulta siempre el calendario de tu comunidad y tu convenio.
 
 ---
 
@@ -278,9 +266,9 @@ Si coinciden tus vacaciones con una baja médica, el artículo 38.4 del Estatuto
 
 Algunas empresas pagan "22 días de vacaciones" confundiendo días hábiles con días naturales. Recuerda: la ley marca un mínimo de **30 días naturales**. Si tu empresa te ofrece 22 días laborables, en realidad te está dando 30 naturales (los 8 días de fin de semana se incluyen automáticamente).
 
-### Error 2: Creer que los festivos son vacaciones
+### Error 2: Dar por sentado cómo se cuentan los festivos
 
-Como explicamos, los festivos que coincidan con tus vacaciones **no se descuentan**. Si tu empresa te los descuenta, está actuando ilegalmente.
+El Estatuto no dice que un festivo que cae en tus vacaciones «no se descuente» ni que descontarlo sea ilegal. En días naturales, el festivo forma parte del periodo de calendario. En días laborables, el convenio suele indicar si cuenta o no. Si tienes dudas sobre el recuento, mira tu convenio y, si hace falta, reclama por escrito.
 
 ### Error 3: Firmar el finiquito sin revisar las vacaciones pendientes
 
@@ -317,7 +305,7 @@ Si la reclamación extrajudicial no funciona, puedes acudir a los **Juzgados de 
 | Días mínimos al año | 30 días naturales (art. 38 ET) |
 | Reducción por jornada parcial | Mismos días, mismo cómputo |
 | Menores de 18 años | 30 + 2 días = 32 naturales mínimos |
-| Festivos durante vacaciones | No se descuentan |
+| Festivos durante vacaciones | El Estatuto no lo regula: en días naturales forman parte del periodo; en laborables, mira el convenio |
 | Intercambio por dinero | Prohibido (excepto en finiquito) |
 | Periodo obligatorio continuo | Al menos 15 días naturales |
 | Antelación de la empresa para fijar fechas | Mínimo 2 meses |
@@ -363,4 +351,4 @@ Recuerda siempre: tus vacaciones son un derecho, no un favor de tu empresa. Si t
 
 *Este artículo tiene carácter informativo y no sustituye el asesoramiento legal profesional. Para casos específicos, consulta con un abogado laboralista.*
 
-*Artículo actualizado en septiembre de 2026. Basado en el Estatuto de los Trabajadores (RDL 2/2015), artículos 38 a 40.*
+*Artículo actualizado en diciembre de 2026. Basado en el Estatuto de los Trabajadores (RDL 2/2015), artículo 38.*
