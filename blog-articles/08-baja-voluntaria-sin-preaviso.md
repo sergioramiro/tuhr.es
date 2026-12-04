@@ -11,13 +11,13 @@ canonical: "https://tuhr.es/blog/baja-voluntaria-sin-preaviso/"
 
 # Baja voluntaria sin preaviso: qué consecuencias tiene
 
-**Última actualización:** septiembre 2026 · **Lectura:** 9 min
+**Última actualización:** diciembre 2026 · **Lectura:** 9 min
 
 ---
 
 Hay situaciones en las que necesitas irte de una empresa ya. No en dos semanas, no en un mes, sino ahora. Un problema familiar, una oportunidad que no puede esperar, un ambiente laboral que se ha vuelto insostenible. La baja voluntaria sin preaviso parece la solución más rápida, pero antes de tomar esa decisión necesitas saber exactamente qué implica: qué dinero puedes perder, qué consecuencias legales tiene y si existen alternativas que te protejan mejor.
 
-En esta guía te explicamos todo lo que necesitas saber sobre la baja voluntaria sin preaviso en España: el preaviso legal, las consecuencias de no darlo, y qué opciones tienes si la situación te obliga a irte de inmediato.
+En esta guía te explicamos todo lo que necesitas saber sobre la baja voluntaria sin preaviso en España: el preaviso que te corresponda, las consecuencias de no darlo, y qué opciones tienes si la situación te obliga a irte de inmediato.
 
 ## ¿Qué es la baja voluntaria?
 
@@ -27,13 +27,13 @@ La baja voluntaria es libre: no necesitas justificación ni permiso de la empres
 
 Eso sí, aunque la decisión es libre, no está libre de consecuencias. La ley establece obligaciones que debes cumplir si quieres evitar perder dinero o enfrentarte a problemas legales.
 
-## El preaviso obligatorio: 15 días (generalmente)
+## El preaviso obligatorio: el del convenio o la costumbre
 
-El artículo 49.1.d del Estatuto de los Trabajadores establece que, en caso de dimisión voluntaria, el trabajador debe comunicar a la empresa su decisión con un **preaviso mínimo de 15 días naturales**. Este plazo se cuenta desde que comunicas la decisión hasta la fecha efectiva de baja.
+El artículo 49.1.d del Estatuto de los Trabajadores establece que, en caso de dimisión, debe mediar **el preaviso que señalen los convenios colectivos o la costumbre del lugar**. El Estatuto no fija un número de días. En muchos convenios el plazo habitual es de 15 días naturales, pero el tuyo puede ser distinto: más corto, más largo o, si el convenio no lo concreta, el que resulte de la costumbre. Se cuenta desde que comunicas la decisión hasta la fecha efectiva de baja. Consulta siempre tu convenio.
 
 ### ¿De dónde sale este plazo?
 
-El plazo de 15 días es el que establece el Estatuto de los Trabajadores como regla general. Sin embargo, tu **convenio colectivo** puede establecer un plazo diferente —superior o inferior—. Por ejemplo, algunos convenios de funciones directivas establecen 30, 60 o incluso 90 días de preaviso. Consulta siempre tu convenio colectivo para saber exactamente cuántos días debes dar.
+El Estatuto no establece un plazo general de 15 días: remite al convenio colectivo y, si este no lo concreta, a la costumbre del lugar. Quince días naturales es un plazo habitual en muchos convenios, pero no es una regla legal. Algunos convenios, sobre todo en puestos de responsabilidad, exigen 30, 60 o incluso 90 días. Consulta siempre tu convenio para saber exactamente cuántos días debes dar.
 
 ### ¿Cómo se comunica la dimisión?
 
@@ -51,11 +51,11 @@ Aquí es donde muchos trabajadores cometen errores. No dar preaviso no es ilegal
 
 ### Consecuencia 1: La empresa puede descontar el preaviso no dado
 
-El artículo 49.1.d del Estatuto de los Trabajadores dice textualmente que la dimisión voluntaria extingue el contrato "con un preaviso mínimo de quince días". Si no das ese preaviso, la empresa tiene derecho a descontar de tu finiquito un **día de salario por cada día de preaviso no concedido**.
+El artículo 49.1.d del Estatuto no regula el descuento ni fija un plazo de quince días. Si no das el preaviso que señale tu convenio (o, en su defecto, la costumbre del lugar), **lo que se pueda descontar del finiquito lo determina el convenio**. En muchos convenios, la empresa puede descontar un día de salario por cada día de preaviso no concedido. Si el convenio no prevé ese descuento, no des por hecho que la empresa puede aplicarlo por su cuenta.
 
-**Ejemplo:** Tienes un salario bruto de 2.000 € al mes y decides darte de baja sin preaviso el 1 de octubre de 2026. La empresa puede descontar de tu finiquito el equivalente a 15 días de salario: 2.000 / 30 × 15 = **1.000 €**.
+**Ejemplo:** Tu convenio exige 15 días de preaviso y permite descontar un día de salario por cada día no preavisado. Tienes un salario bruto de 2.000 € al mes y decides darte de baja sin preaviso el 1 de octubre de 2026. En ese caso, la empresa podría descontar de tu finiquito el equivalente a 15 días de salario: 2.000 / 30 × 15 = **1.000 €**.
 
-Este descuento es legal y la empresa puede aplicarlo. Es la consecuencia económica más directa de no dar preaviso.
+Cuando el convenio contempla ese descuento, es la consecuencia económica más directa de no preavisar.
 
 ### Consecuencia 2: Puedes perder días de vacaciones
 
@@ -88,7 +88,7 @@ Ana tiene un salario de 2.200 € brutos al mes, 2 pagas extras de 2.200 € cad
 - Pagas extras proporcionales (258 días trabajados en 2026): (2.200 × 2) × 258/365 = **3.114,52 €**
 - Vacaciones no disfrutadas: (2.200/30) × 12 = **880,00 €**
 - **Total finiquito bruto: 5.094,52 €**
-- **Menos descuento por no dar preaviso (15 días): 1.100,00 €**
+- **Menos descuento por no dar preaviso, si el convenio exige 15 días y permite ese descuento: 1.100,00 €**
 - **Total finiquito neto estimado: 3.994,52 €**
 
 ## ¿Puedo evitar el descuento del preaviso?
@@ -103,7 +103,7 @@ Para que se aplique este artículo, el incumplimiento debe ser **grave** y reite
 
 ### Situación 2: Mutuo acuerdo
 
-Si la empresa y tú estáis de acuerdo en que te vas antes de tiempo, podéis pactar una fecha de baja sin penalización. En ese caso, la empresa renuncia al derecho de descontar el preaviso no dado. Es importante que este acuerdo quede **por escrito**.
+Si la empresa y tú estáis de acuerdo en que te vas antes de tiempo, podéis pactar una fecha de baja sin penalización. En ese caso, la empresa renuncia a aplicar el descuento que, en su caso, prevea el convenio. Es importante que este acuerdo quede **por escrito**.
 
 ### Situación 3: Causas de fuerza mayor
 
@@ -125,7 +125,7 @@ Si estás en periodo de prueba y decides irte, no tienes obligación de dar prea
 
 ## Checklist antes de darte de baja voluntaria
 
-1. **Consulta tu convenio colectivo.** El plazo de preaviso puede ser distinto a los 15 días del Estatuto.
+1. **Consulta tu convenio colectivo.** El preaviso es el que marque el convenio o, si no lo concreta, la costumbre del lugar. En muchos convenios son 15 días, pero no es un plazo del Estatuto.
 2. **Calcula cuánto perderías.** Suma el descuento del preaviso no dado y compáralo con la alternativa de esperar.
 3. **Comunica por escrito.** Usa burofax o correo electrónico con acuse de recibo. Nunca verbal.
 4. **Pide tu finiquito por escrito.** La empresa debe entregarte un desglose detallado.
@@ -135,7 +135,7 @@ Si estás en periodo de prueba y decides irte, no tienes obligación de dar prea
 
 ## Conclusión
 
-La baja voluntaria sin preaviso es tu derecho, pero tiene un coste económico claro: la empresa puede descontarte los días de preaviso no concedidos de tu finiquito. Antes de tomar esa decisión, valora si puedes dar el preaviso, si tienes derecho a excedencia, o si la empresa está incumpliendo sus obligaciones (en cuyo caso podrías dimitir con derecho a indemnización).
+La baja voluntaria sin preaviso es tu derecho, pero puede tener un coste económico: si no das el preaviso de tu convenio o de la costumbre del lugar, la empresa puede aplicar el descuento que ese convenio prevea en tu finiquito. Antes de tomar esa decisión, valora si puedes dar el preaviso, si tienes derecho a excedencia, o si la empresa está incumpliendo sus obligaciones (en cuyo caso podrías dimitir con derecho a indemnización).
 
 Lo más importante es que actúes con información. Calcula cuánto cobrarás antes de comunicar la dimisión, usa nuestra [calculadora de finiquito](/calculadoras/finiquito/) para obtener una estimación, y asegúrate de que la empresa cumpla con todo lo que te debe.
 

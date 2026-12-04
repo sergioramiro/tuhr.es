@@ -10,7 +10,7 @@ readTime: 10 min
 
 # Vacaciones laborales en España: tus derechos reales en 2026
 
-**Última actualización:** Septiembre 2026 | **Lectura:** 10 min
+**Última actualización:** Diciembre 2026 | **Lectura:** 10 min
 
 ---
 
@@ -38,11 +38,11 @@ Si en cambio prefieres disfrutar solo los días laborables (lunes a viernes), te
 
 Sí. El artículo 38.1 establece que los 30 días son el **mínimo legal**. Tu convenio colectivo o contrato individual pueden mejorar esta cifra. Muchos convenios de grandes empresas o sectores específicos (banca, energía, administración pública) contemplan 31, 32 o incluso más días de vacaciones. Consulta siempre tu convenio colectivo para saber exactamente cuántos días te corresponden.
 
-**Ejemplo real:** El convenio colectivo del sector de la banca en España establece 34 días naturales de vacaciones para la mayoría de sus trabajadores. Si trabajas en una entidad bancaria, tu derecho supera el mínimo legal.
+**Ejemplo:** Muchos convenios de sector o de empresa mejoran el mínimo de 30 días naturales. Si trabajas en un sector con convenio propio, tu derecho puede superar ese mínimo. Consulta siempre el texto que te aplique.
 
 ### ¿Y los menores de 18 años?
 
-El artículo 38.4 del Estatuto de los Trabajadores establece que el periodo de vacaciones de los menores de dieciocho años será, como mínimo, **dos días más** que el de los mayores de esa edad. Esto significa que un trabajador menor de 18 años tiene derecho a al menos 32 días naturales de vacaciones.
+El artículo 38 del Estatuto **no** establece que los menores de dieciocho años tengan dos días más de vacaciones. Esa cifra no está en el precepto. Los menores de 18 años sí tienen otras protecciones (por ejemplo, el descanso semanal mínimo de dos días ininterrumpidos, art. 37.1). Si tu convenio mejora el mínimo de vacaciones, se aplica ese convenio. Consulta siempre el texto que te corresponda.
 
 ---
 
@@ -54,11 +54,11 @@ Si solo quieres el número, tenemos una guía de [cómo se calculan los días de
 
 ### Fórmula de cálculo proporcional
 
-La fórmula es sencilla:
+El Estatuto no fija una fórmula de prorrateo. En la práctica se usa este cálculo habitual, que tu convenio puede concretar o sustituir:
 
 **(Días de vacaciones anuales × Meses trabajados) ÷ 12**
 
-Cada mes completo trabajado genera 2,5 días naturales de vacaciones (30 días ÷ 12 meses).
+Si el mínimo es de 30 días naturales, cada mes completo equivale a 2,5 días (30 ÷ 12). Es una aproximación habitual, no una norma del artículo 38.
 
 **Ejemplo 1 — Incorporación a mitad de año:**
 
@@ -86,33 +86,21 @@ Ana tiene un contrato temporal de enero a abril de 2026. Trabajará 4 meses.
 
 ### ¿Qué cuenta como mes completo?
 
-Para el cálculo proporcional, se entiende por mes completo aquel en el que el trabajador ha estado dado de alta durante al menos **15 días naturales** del mes. Si empezaste el 20 de marzo, marzo no contará como mes completo a efectos de vacaciones.
+El Estatuto no define qué es un mes completo a estos efectos. Un criterio habitual, que muchos convenios recogen, es contar el mes si has estado de alta al menos **15 días naturales**. Si empezaste el 20 de marzo, marzo no contaría como mes completo según ese criterio. Comprueba si tu convenio dice otra cosa.
 
 ---
 
 ## ¿Qué pasa con los días festivos? ¿Se descuentan?
 
-Esta es una de las dudas más habituales y la respuesta es inequívoca: **los días festivos no se descuentan de tus vacaciones.**
+Esta es una de las dudas más habituales. El artículo 38 del Estatuto de los Trabajadores no regula qué ocurre cuando un festivo cae dentro de las vacaciones. Sí fija un mínimo de **30 días naturales** al año —y los días naturales son días de calendario: incluyen sábados, domingos y festivos—, que no se pueden sustituir por dinero mientras dura el contrato. Las fechas se acuerdan entre la empresa y tú, de conformidad con el convenio, y debes conocerlas con al menos dos meses de antelación. Si el periodo coincide con una incapacidad temporal o con una suspensión por nacimiento o cuidado prevista en el artículo 48, el propio artículo 38 permite disfrutarlas en otra fecha, en los términos de ese precepto.
 
-Si tus vacaciones coinciden con un puente o un festivo nacional o autonómico, ese día festivo sigue siendo festivo y no "consume" tu derecho a vacaciones. Es decir, si te vas de vacaciones del 6 al 10 de enero (del lunes 5 al viernes 9), el martes 6 de enero (Epifanía del Señor) es festivo y no se te descuenta de tus 30 días naturales. Sin embargo, los días de fin de semana entre medias (sábado y domingo) sí cuentan como parte del periodo vacacional, aunque no trabajes esos días.
+Por eso, si tus vacaciones se computan en **días naturales**, un festivo que cae dentro del periodo forma parte de esos días de calendario. No esperes, como regla del Estatuto, que ese festivo se sume o se «descuente» a mayores. **Ejemplo:** si disfrutas del 1 al 30 de julio (30 días naturales) y en ese tramo hay un festivo, ese festivo ya cuenta como uno de los 30 días.
 
-### Ejemplo práctico del efecto festivos
-
-Imagina que te vas de vacaciones del 29 de diciembre de 2025 al 1 de enero de 2026:
-
-- **29 diciembre (lunes):** vacaciones
-- **30 diciembre (martes):** vacaciones
-- **31 diciembre (miércoles):** vacaciones
-- **1 enero (jueves):** festivo (Año Nuevo) — **NO** consume vacaciones
-- **2 enero (viernes):** vacaciones
-- **3 enero (sábado):** fin de semana — consume vacaciones
-- **4 enero (domingo):** fin de semana — consume vacaciones
-
-En este caso, de los 7 días de ausencia, solo 5 se descuentan de tus vacaciones (30 diciembre, 31 diciembre, 2 enero, 3 enero y 4 enero). El 1 de enero es festivo y el fin de semana 3-4 sí cuenta. Tu.balance real: **5 días de vacaciones consumidos**.
+Si tu convenio computa las vacaciones en **días laborables**, el trato del festivo puede ser otro: en muchos casos el festivo no se cuenta como día de vacaciones, porque no era laborable. Eso no lo dice el Estatuto; depende de cómo esté redactado tu convenio. Compruébalo ahí antes de dar por sentado un recuento u otro.
 
 ### Los puentes no están regulados estatalmente
 
-El gobierno puede declarar un día como festivo nacional (como el puente del 6 de diciembre cuando cae entre semana), pero la decisión de crear puentes recae en las Comunidades Autónomas. Si tu comunidad no declara el puente, ese día es laborable y, si coinciden con tus vacaciones, no se te descuenta como festivo. Consulta siempre el calendario de tu comunidad.
+El Gobierno puede declarar un día como festivo nacional, pero la decisión de crear puentes recae en las Comunidades Autónomas. Si tu comunidad no declara el puente, ese día es laborable. Cómo se cuente si cae junto a tus vacaciones depende de si tu convenio computa en días naturales o laborables. Consulta siempre el calendario de tu comunidad y tu convenio.
 
 ---
 
@@ -122,7 +110,7 @@ El gobierno puede declarar un día como festivo nacional (como el puente del 6 d
 
 ### ¿Por qué existe esta prohibición?
 
-El derecho a vacaciones es un derecho **irrenunciable** del trabajador (artículo 7 del Convenio 132 de la OIT y artículo 38 del Estatuto de los Trabajadores). La finalidad es garantizar que el trabajador descanse efectivamente, ya que el descanso es esencial para la salud física y mental y para la reconciliación de la vida personal y laboral. Si se permitiera el intercambio monetario, muchas empresas presionarían a sus empleados para que no se fueran de vacaciones a cambio de dinero, lo que iría contra el espíritu de la norma.
+El derecho a vacaciones es un derecho **irrenunciable** del trabajador: el artículo 3.5 del Estatuto impide disponer de los derechos de derecho necesario, y el artículo 12 del Convenio 132 de la OIT (BOE de 5 de julio de 1974) declara nulos o prohibidos, según las condiciones nacionales, los acuerdos por los que se renuncie al mínimo de vacaciones de ese convenio o se ceda a cambio de indemnización o de otro modo. La finalidad es garantizar que el trabajador descanse efectivamente, ya que el descanso es esencial para la salud física y mental y para la reconciliación de la vida personal y laboral. Si se permitiera el intercambio monetario, muchas empresas presionarían a sus empleados para que no se fueran de vacaciones a cambio de dinero, lo que iría contra el espíritu de la norma.
 
 ### La única excepción: finiquito
 
@@ -176,13 +164,13 @@ Este importe se abona en el finiquito y tributa como salario habitual (con reten
 
 ### ¿Qué pasa con las vacaciones de años anteriores?
 
-Si tenías vacaciones pendientes de años anteriores (por ejemplo, porque estuviste de baja médica o de excedencia), esas vacaciones también se deben abonar económicamente al extinguirse el contrato. El Tribunal Supremo ha establecido reiteradamente que el trabajador no puede perder el derecho a sus vacaciones por causas ajenas a su voluntad.
+Si tenías vacaciones pendientes de años anteriores (por ejemplo, porque una incapacidad temporal te impidió disfrutarlas en los términos del artículo 38.3), esas vacaciones también se deben abonar económicamente al extinguirse el contrato.
 
 ---
 
 ## Calendario de festivos 2026 en España
 
-Conocer los festivos nacionales te permite planificar mejor tus vacaciones y sacar el máximo partido a los puentes. El Real Decreto del gobierno establece los 10 festivos nacionales (que pueden variar según la Comunidad Autónoma):
+Conocer los festivos te permite planificar mejor tus vacaciones y sacar partido a los puentes. El artículo 37.2 del Estatuto fija un máximo de **catorce fiestas laborales** al año, de las cuales **dos son locales**. Deben respetarse siempre, como fiestas de ámbito nacional, Navidad, Año Nuevo, el 1 de mayo y el 12 de octubre. Las comunidades autónomas, dentro de ese límite de catorce, pueden señalar fiestas tradicionales sustituyendo algunas de ámbito nacional, en los términos de ese precepto. El calendario concreto de cada año se publica oficialmente y puede variar por comunidad. Como orientación, en 2026 coinciden en estos días (comprueba el de tu comunidad, porque alguna fecha, como el Jueves Santo, puede sustituirse):
 
 | Fecha | Día | Festivo |
 |-------|-----|---------|
@@ -209,7 +197,7 @@ Conocer los festivos nacionales te permite planificar mejor tus vacaciones y sac
 
 ### Festivos autonómicos que debes conocer
 
-Cada Comunidad Autónoma tiene derecho a designar **dos festivos locales** adicionales (uno puede ser sustituido por un festivo local del municipio). Por ejemplo:
+Dentro de las catorce fiestas del artículo 37.2, dos son locales (del municipio) y las comunidades pueden señalar las que por tradición les sean propias, sustituyendo fiestas de ámbito nacional. Ejemplos habituales (comprueba siempre el calendario oficial de ese año):
 
 - **Cataluña:** Sant Jordi (23 de abril) y Sant Esteve (26 de diciembre)
 - **País Vasco:** Día del País Vasco (25 de octubre)
@@ -236,9 +224,9 @@ Con los puentes de 2026, puedes conseguir semanas completas de descanso usando m
 
 ### 2. Negocia las fechas con tu empresa con tiempo
 
-El artículo 38.2 del Estatuto de los Trabajadores dice que el periodo de vacaciones se fijará de **común acuerdo** entre trabajador y empresa, pudiendo dividirse en dos o más periodos (al menos uno de ellos de al menos 15 días naturales).
+El artículo 38.2 del Estatuto de los Trabajadores dice que el periodo o periodos de vacaciones se fijarán de **común acuerdo** entre la empresa y tú, de conformidad con lo que, en su caso, establezca el convenio sobre la planificación anual. El Estatuto no dice que uno de los periodos deba ser de al menos 15 días naturales. Esa idea proviene, en realidad, del artículo 8.2 del Convenio 132 de la OIT (BOE de 5 de julio de 1974): salvo que un acuerdo entre la empresa y tú disponga otra cosa, y siempre que te corresponda tal periodo por tus servicios, una de las fracciones debe consistir en **al menos dos semanas laborables ininterrumpidas**.
 
-La empresa puede fijar el periodo de vacaciones si no hay acuerdo, pero siempre con **al menos 2 meses de antelación** respecto al día de inicio del periodo vacacional. Si necesitas unas fechas concretas, comunícalo por escrito a tu empresa con suficiente margen de tiempo.
+Si no hay acuerdo, no es la empresa quien impone las fechas: el artículo 38.2 remite a la **jurisdicción social**, que las fija por un procedimiento sumario y preferente, y su decisión es irrecurrible. Además, el artículo 38.3 exige que conozcas las fechas que te correspondan **al menos dos meses antes** de que empiece el disfrute. Si necesitas unas fechas concretas, comunícalo por escrito con suficiente margen.
 
 ### 3. Comunica tus vacaciones por escrito
 
@@ -250,7 +238,7 @@ Aunque la ley no exige una forma específica para solicitar vacaciones, es recom
 
 ### 4. No acumules vacaciones al final del año
 
-El artículo 38.5 establece que el periodo de vacaciones debe disfrutarse dentro del **año natural** (de 1 de enero a 31 de diciembre). Si por circunstancias excepcionales no pudiste disfrutarlas (enfermedad, excedencia, etc.), podrás acumularlas hasta un máximo de **18 meses** a partir del 1 de enero del año siguiente.
+El Estatuto no dice, como regla general, que las vacaciones deban disfrutarse dentro del año natural y puedan acumularse hasta 18 meses desde el 1 de enero siguiente. El plazo de dieciocho meses del artículo 38.3 se aplica cuando una incapacidad temporal por contingencias distintas del embarazo, el parto o la lactancia te impide disfrutarlas, total o parcialmente, en el año natural: entonces puedes tomarlas al terminar la baja, si no han pasado más de dieciocho meses desde el final del año en que se originaron. En el resto de casos, mira tu convenio y no dejes el disfrute para el último momento si puedes evitarlo.
 
 Acumular vacaciones genera una carga mental innecesaria y puede generar conflictos con la empresa si intentas disfrutarlas todas juntas. Lo ideal es planificar al menos una semana de descanso por trimestre.
 
@@ -266,9 +254,11 @@ Consulta tu convenio colectivo en el BOE o en la web de tu sindicato.
 
 ### 6. Si estás de baja médica durante vacaciones
 
-Si coinciden tus vacaciones con una baja médica, el artículo 38.4 del Estatuto de los Trabajadores establece que **las vacaciones se postponen**. Es decir, los días de baja durante el periodo vacacional no consumen vacaciones y podrás disfrutarlos después de reincorporarte.
+La regla está en el artículo **38.3** del Estatuto. Si el periodo de vacaciones fijado en el calendario coincide con una incapacidad temporal por embarazo, parto o lactancia natural, o con una suspensión del contrato de los apartados 4, 5 y 7 del artículo 48, tienes derecho a disfrutar las vacaciones en otra fecha al terminar esa situación, aunque haya acabado el año natural.
 
-**Ejemplo:** Estás de vacaciones del 1 al 14 de julio pero te pones enfermo del 5 al 10 de julio. Esos 6 días de baja no se descuentan de tus vacaciones. Podrás disfrutar esos 6 días más adelante (junto con los 8 días de vacaciones restantes que sí disfrutaste).
+Si coincide con una incapacidad temporal por **otras contingencias** que te impida disfrutarlas, total o parcialmente, durante el año natural, podrás tomarlas cuando termine la baja, **siempre que no hayan transcurrido más de dieciocho meses** desde el final del año en que se originaron.
+
+El artículo no dice que cualquier baja que empiece cuando ya estás de vacaciones interrumpa automáticamente esos días. Si te ocurre, mira cómo está redactado tu convenio y, si hace falta, asesórate: el encaje depende de si esa incapacidad te impidió disfrutar el periodo en el año natural, en los términos del 38.3.
 
 ---
 
@@ -278,9 +268,9 @@ Si coinciden tus vacaciones con una baja médica, el artículo 38.4 del Estatuto
 
 Algunas empresas pagan "22 días de vacaciones" confundiendo días hábiles con días naturales. Recuerda: la ley marca un mínimo de **30 días naturales**. Si tu empresa te ofrece 22 días laborables, en realidad te está dando 30 naturales (los 8 días de fin de semana se incluyen automáticamente).
 
-### Error 2: Creer que los festivos son vacaciones
+### Error 2: Dar por sentado cómo se cuentan los festivos
 
-Como explicamos, los festivos que coincidan con tus vacaciones **no se descuentan**. Si tu empresa te los descuenta, está actuando ilegalmente.
+El Estatuto no dice que un festivo que cae en tus vacaciones «no se descuente» ni que descontarlo sea ilegal. En días naturales, el festivo forma parte del periodo de calendario. En días laborables, el convenio suele indicar si cuenta o no. Si tienes dudas sobre el recuento, mira tu convenio y, si hace falta, reclama por escrito.
 
 ### Error 3: Firmar el finiquito sin revisar las vacaciones pendientes
 
@@ -302,11 +292,11 @@ Envía un burofax o un correo electrónico certificado a tu empresa manifestando
 
 ### 2. Inspección de Trabajo
 
-Puedes presentar una denuncia ante la Inspección de Trabajo y Seguridad Social. La empresa puede ser sancionada con multas de hasta **6.250 €** (infracción grave) o **187.515 €** (infracción muy grave) por negar vacaciones.
+Puedes presentar una denuncia ante la Inspección de Trabajo y Seguridad Social. La transgresión de las normas sobre vacaciones es una infracción **grave** (art. 7.5 de la Ley sobre Infracciones y Sanciones en el Orden Social, texto refundido aprobado por el Real Decreto Legislativo 5/2000). Según el artículo 40.1.b de esa ley (texto consolidado, última actualización publicada el 18/11/2026), las infracciones graves se sancionan con multa de **751 a 7.500 euros**, según el grado.
 
 ### 3. Vía judicial
 
-Si la reclamación extrajudicial no funciona, puedes acudir a los **Juzgados de lo Social** para reclamar tu derecho. El plazo para impugnar es de **20 días hábiles** desde que se produjo la negativa. En estos casos es muy recomendable contar con asesoramiento legal.
+Si la reclamación extrajudicial no funciona, puedes acudir a los **Juzgados de lo Social**. El artículo 38.2 del Estatuto prevé, para el desacuerdo sobre las fechas, un procedimiento sumario y preferente. El plazo de veinte días hábiles del artículo 59 del Estatuto es el de caducidad de la acción de despido y de otras decisiones que ese precepto enumera, no el de una negativa de vacaciones. Para el plazo que te corresponda, asesórate; en estos casos es muy recomendable contar con asesoramiento legal.
 
 ---
 
@@ -314,16 +304,16 @@ Si la reclamación extrajudicial no funciona, puedes acudir a los **Juzgados de 
 
 | Concepto | Derecho |
 |----------|---------|
-| Días mínimos al año | 30 días naturales (art. 38 ET) |
-| Reducción por jornada parcial | Mismos días, mismo cómputo |
-| Menores de 18 años | 30 + 2 días = 32 naturales mínimos |
-| Festivos durante vacaciones | No se descuentan |
-| Intercambio por dinero | Prohibido (excepto en finiquito) |
-| Periodo obligatorio continuo | Al menos 15 días naturales |
-| Antelación de la empresa para fijar fechas | Mínimo 2 meses |
-| Plazo máximo de disfrute | Hasta 18 meses del año siguiente |
-| Vacaciones y baja médica | Se postponen (art. 38.4 ET) |
-| Negativa de la empresa | Sanciónable (Inscripción de Trabajo) |
+| Días mínimos al año | 30 días naturales (art. 38.1 ET) |
+| Tiempo parcial | El mínimo del art. 38 rige también a tiempo parcial; el convenio puede concretar el cómputo |
+| Menores de 18 años | El art. 38 no les añade dos días; sí tienen otras protecciones (p. ej. art. 37.1 ET) |
+| Festivos durante vacaciones | El Estatuto no lo regula: en días naturales forman parte del periodo; en laborables, mira el convenio |
+| Intercambio por dinero | Prohibido mientras dura el contrato (art. 38.1); al extinguirse, se abonan las no disfrutadas |
+| Fraccionamiento | El art. 38 no impone un bloque mínimo; el Convenio 132 OIT, art. 8.2, prevé al menos dos semanas laborables ininterrumpidas, salvo acuerdo |
+| Antelación de las fechas | El trabajador las conocerá con al menos dos meses de antelación (art. 38.3 ET) |
+| Disfrute fuera del año natural | En los supuestos del art. 38.3 (IT o suspensión por nacimiento o cuidado), no como regla general |
+| Vacaciones e incapacidad temporal | Art. 38.3 ET: si la IT impide disfrutarlas en el año natural, se pueden tomar después, con el límite de 18 meses en las IT distintas de embarazo, parto o lactancia |
+| Negativa de la empresa | Puede denunciarse ante la Inspección de Trabajo (LISOS art. 7.5) |
 
 ---
 
@@ -331,11 +321,11 @@ Si la reclamación extrajudicial no funciona, puedes acudir a los **Juzgados de 
 
 ### ¿Se generan vacaciones durante un ERTE?
 
-No. Durante un periodo de suspensión del contrato por ERTE, no se generan vacaciones. El cómputo de tiempo trabajado se interrumpe mientras dura la suspensión y se retoma cuando el trabajador se reincorpora.
+Depende del tipo de ERTE. El Estatuto no lo dice con esas palabras. Si el ERTE **suspende** el contrato, lo habitual es que no se generen vacaciones durante el periodo suspendido. Si es una **reducción de jornada**, lo normal es que sí se sigan generando, a menudo en proporción a lo trabajado. Comprueba tu convenio y la resolución que te aplique.
 
 ### ¿Y si estoy en excedencia voluntaria?
 
-Igual que el ERTE, durante la excedencia voluntaria no se generan vacaciones ni se computa tiempo a efectos de antigüedad.
+Durante la excedencia voluntaria el contrato está en suspenso y, por lo general, no se generan vacaciones. El artículo 46 del Estatuto no atribuye a esta excedencia el cómputo de antigüedad, a diferencia de la excedencia forzosa (art. 46.1) o la de cuidado de hijos o familiares (art. 46.3), cuyos periodos sí son computables a esos efectos.
 
 ### ¿Puedo solicitar vacaciones el primer día de trabajo?
 
@@ -347,7 +337,7 @@ Si te ausentas sin la autorización de la empresa, puede ser considerado **aband
 
 ### ¿Se pueden acumular vacaciones de dos años?
 
-Solo excepcionalmente. Si por causas justificadas (enfermedad, excedencia forzosa, maternidad/paternidad) no pudiste disfrutar las vacaciones de un año, puedes acumularlas hasta un máximo de **18 meses** a partir del 1 de enero del siguiente año.
+No como regla general del Estatuto. El artículo 38.3 permite disfrutarlas fuera del año natural cuando coinciden con una incapacidad temporal o con una suspensión por nacimiento o cuidado, en los términos de ese precepto (con el límite de dieciocho meses en las IT distintas del embarazo, el parto o la lactancia). Fuera de esos casos, mira tu convenio.
 
 ---
 
@@ -363,4 +353,4 @@ Recuerda siempre: tus vacaciones son un derecho, no un favor de tu empresa. Si t
 
 *Este artículo tiene carácter informativo y no sustituye el asesoramiento legal profesional. Para casos específicos, consulta con un abogado laboralista.*
 
-*Artículo actualizado en septiembre de 2026. Basado en el Estatuto de los Trabajadores (RDL 2/2015), artículos 38 a 40.*
+*Artículo actualizado en diciembre de 2026. Basado en el Estatuto de los Trabajadores (RDL 2/2015), artículo 38.*
